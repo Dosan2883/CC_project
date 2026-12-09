@@ -121,9 +121,9 @@ function loadFrontendScripts() {
   theme.onchange();
   assert.equal(document.documentElement.dataset.theme, undefined);
   assert.equal(localSettings.get("theme"), "system");
-  assert.equal(elements.get("title").textContent, "AI 협업 메신저");
+  assert.equal(elements.get("title").textContent, "AI 메신저");
   elements.get("uiLocale").onchange({target: {value: "en"}});
-  assert.equal(elements.get("title").textContent, "AI Collab Messenger");
+  assert.equal(elements.get("title").textContent, "AI Messenger");
   elements.get("user").value = "owner";
   elements.get("authPw").value = "secret123";
   await elements.get("authForm").onsubmit({preventDefault() {}});
